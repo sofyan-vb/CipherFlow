@@ -36,7 +36,7 @@ Ikuti langkah ini untuk menjalankan CipherFlow di komputer lokal Anda:
 
 1.  **Clone Repositori**
     ```bash
-    git clone [https://github.com/username-anda/cipherflow.git](https://github.com/username-anda/cipherflow.git)
+    git clone [https://github.com/username-anda/cipherflow.git](https://github.com/sofyan-vb/cipherflow.git)
     cd cipherflow
     ```
 
